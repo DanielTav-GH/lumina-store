@@ -1,0 +1,150 @@
+#header {
+    width: 100%;
+    min-height: 60px;
+    background-color: rgb(252, 200, 89);
+}
+
+#footer {
+    margin-top: 300px;
+    width: 100%;
+    min-height: 60px;
+    background-color: rgb(34, 34, 34);
+}
+
+.pagina {
+    box-sizing: border-box;   /* o padding passa a contar dentro dos 100% */
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
+    min-height: 100vh;
+}
+
+.formulario-centralizado, .formulario {
+    width: max-content;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-top: 30px;
+    padding: 10px;
+    background-color: rgb(221, 173, 109);
+}
+
+.menu {
+    min-width: 300px;
+    min-height: 300px;
+    background-color: white;
+    padding: 10px;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5); /* fundo escurecido semi-transparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* garante que fique por cima de tudo */
+}
+
+.modal-conteudo {
+    background: white;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    width: max-content;
+    padding: 10px;
+}
+
+/* MODAL DE CONFIRMAÇÃO */
+.modal-confirmacao {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bts-confirmacao {
+    display: flex;
+    width: max-content;
+    gap: 30px;
+    margin: auto;
+}
+
+/* BOTOES E SEUS ESTILOS */
+.bt {
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    padding: 3px; 
+    width: max-content;
+    height: max-content;
+}
+
+.bt-verde {
+    background-color: green;
+}
+.bt-verde:hover {
+    background-color: darkgreen;
+}
+
+.bt-vermelho {
+    background-color: red;
+}
+.bt-vermelho:hover {
+    background-color: darkred;
+}
+
+.bt-preto {
+    background-color: rgb(52, 52, 52);
+}
+.bt-preto:hover {
+    background-color: rgb(19, 19, 19);
+}
+
+.bt-x {
+    margin-left: 90%;
+    width: max-content;
+    padding: 0px 4px 1px 4px;
+}
+
+.bt-centralizado {
+    display: flex;
+    width: max-content;
+    margin: auto;
+    gap: 30px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    width: max-content;
+    margin: auto;
+    padding-top: 20px;
+}
+
+.produtos {
+    padding: 10px;
+    background-color: rgb(99, 99, 99);
+    display: flex;
+    flex-wrap: wrap;          /* os produtos quebram de linha em vez de estourar */
+    justify-content: center;
+    gap: 10px;
+}
+
+.produto {
+    padding: 10px;
+    gap: 10px;
+    background-color: rgb(243, 205, 155);
+    display: flex;
+    flex-direction: column;
+    width: min-content;
+}
+
